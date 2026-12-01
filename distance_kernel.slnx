@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="distance_kernel/Project1.vcxproj" Id="6188a4b0-f8af-4314-b432-72ae002a96c9" />
+</Solution>
