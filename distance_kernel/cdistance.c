@@ -92,6 +92,20 @@ int main() {
         printf("%.8f ", za[i]);
     }
 
+    int errors = 0;   
+    for (int i = 0; i < n; i++) {
+        if (fabsf(zc[i] - za[i]) > 1e-5f) {
+            errors++;
+        }
+    }
+    
+    if (errors == 0) {
+        printf("\n\nx86-64 kernel output is correct\n");
+    }
+    else {
+        printf("\n\nx86-64 kernel output is incorrect (%d errors)\n", errors);
+    }
+
     free(x1);
     free(x2);
     free(y1);
